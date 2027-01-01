@@ -4,6 +4,8 @@
 
 [English below](#english)
 
+![Главное окно StyleForge](images/styleforge-main-window.webp)
+
 ## Скачать
 
 **[Последняя версия → Releases](https://github.com/Murkirpus/StyleForge-release/releases/latest)**, файл `StyleForge-<версия>-x64.zip`.
@@ -18,6 +20,8 @@
 
 ## Что умеет
 
+![Редактор нот](images/styleforge-note-editor.webp)
+
 - Собирает стиль из секций и отдельных партий разных стилей. Исходные файлы не меняются.
 - Играет собранное сразу, с аккордами от MIDI-клавиатуры или кнопок на экране.
 - Редактор нот, запись с клавиатуры, квантование, голоса, громкость, эффекты и правила CASM.
@@ -28,6 +32,8 @@
 
 - `styleforge.exe`: программа;
 - `libfluidsynth-3.dll`, `sndfile.dll`: [FluidSynth](https://github.com/FluidSynth/fluidsynth) 2.6.4 и [libsndfile](https://github.com/libsndfile/libsndfile) из официального выпуска FluidSynth для Windows x64, без изменений (LGPL 2.1, текст лицензии в `licenses`). Нужны только для звука через банк SF2.
+
+Подробнее: [статья о StyleForge на murkir.com](https://murkir.com/styleforge-konstruktor-stilej-yamaha-sty). Играть готовыми стилями можно в [RustHost](https://github.com/Murkirpus/RustHost-release).
 
 Связаться: [murkir.com](https://murkir.com/), Telegram [@Murkir_Security](https://t.me/Murkir_Security).
 
